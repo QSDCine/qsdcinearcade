@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Juego sin conexión · QSDCine ARCADE</title>
+  <link rel="stylesheet" href="offline.css">
+  <link rel="manifest" href="manifest.json">
+</head>
+<body>
+  <main id="app"><section id="online-ui">
+    <h1>Juego sin conexión</h1>
+    <p>Descarga las 300 bandas sonoras (unos 600 MB). Mantén esta pantalla abierta durante la descarga. Si se interrumpe, podrás continuar donde lo dejaste.</p>
+    <progress id="bar" max="300" value="0" aria-label="Bandas sonoras guardadas"></progress>
+    <div id="progreso"></div>
+    <p id="status" role="status"></p>
+    <button id="download" disabled>Descargar audios</button>
+    <a href="./index.html">Volver al juego</a>
+  </section></main>
+  <script src="./register.js"></script>
+  <script type="module" src="./offline.js"></script>
+</body>
+</html>
