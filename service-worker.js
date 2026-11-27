@@ -1,5 +1,5 @@
 const scope = self.registration.scope;
-const shellCache = 'qsdcine-arcade-shell:' + scope + ':v1';
+const shellCache = 'qsdcine-arcade-shell:' + scope + ':v2';
 const audioCache = 'qsdcine-arcade-audio:' + scope;
 const assets = [
   'index.html', 'style.css', 'script.js', 'movies.js', 'register.js',
